@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="胡嘉育的深度研究智能体项目作品集：从需求分析、多智能体架构到部署验证。">
+  <title>深度研究智能体 · 胡嘉育作品集</title>
+  <link rel="stylesheet" href="/deep-research-portfolio/style.css">
+  <link rel="stylesheet" href="/deep-research-portfolio/portfolio-v2.css">
+</head>
+<body>
+  <header class="nav"><a class="brand" href="#top"><i>◆</i> JIAYU / PORTFOLIO</a><nav><a href="#thinking">产品思考</a><a href="#difference">为什么自研</a><a href="#case">探索案例</a><a class="github-nav" href="https://github.com/hujy-0525/deep-research-agent" target="_blank" rel="noreferrer">GitHub ↗</a><a class="nav-cta" href="/deep-research-portfolio/demo.html">进入演示工作台 ↗</a></nav></header>
+  <main id="top">
+    <section class="hero section">
+      <div class="eyebrow">AI PRODUCT CASE STUDY · 2026</div>
+      <h1>把“让 AI 搜一下”<br>做成一条<span>可追溯的研究生产线</span></h1>
+      <p class="lead">一款深度研究智能体：将复杂课题拆解为可执行任务，通过多轮检索、证据归纳、反思补充和报告写作，输出带来源、可继续、可复核的研究结果。</p>
+      <div class="hero-actions"><a class="button primary" href="/deep-research-portfolio/demo.html">进入演示工作台</a><a class="button ghost github-button" href="https://github.com/hujy-0525/deep-research-agent" target="_blank" rel="noreferrer"><span aria-hidden="true">⌘</span> 查看 GitHub 源码 ↗</a><a class="button ghost" href="#thinking">查看设计过程 ↓</a></div>
+      <div class="meta-grid">
+        <article><small>我的角色</small><b>产品设计 / Agent 架构 / Vibe Coding</b></article>
+        <article><small>交付形态</small><b>独立 Web 产品 · 已部署</b></article>
+        <article><small>核心能力</small><b>规划 · 检索 · 总结 · 反思 · 写作</b></article>
+      </div>
+      <div id="demo" class="product-frame" aria-label="深度研究助手界面示意">
+        <div class="browser"><span></span><span></span><span></span><em>深度研究助手 / Research Workspace</em></div>
+        <div class="app-shell">
+          <aside><div class="mini-logo">◆ 深度研究助手</div><label>研究主题</label><strong>AI 将如何改变知识工作？</strong><label>总体进度</label><div class="progress"><i></i></div><small>3 / 3 · 研究完成</small><button>导出 Markdown</button></aside>
+          <div class="plan"><small>RESEARCH PLAN</small><h3>任务列表</h3><div class="task">✓ 梳理概念与研究边界</div><div class="task">✓ 检索权威证据与行业资料</div><div class="task">✓ 分析趋势、分歧与风险</div><h4>Agent 协作</h4><div class="agent">01 · TODO Planner <b>✓</b></div><div class="agent">02 · Task Summarizer <b>✓</b></div><div class="agent">03 · Report Writer <b>✓</b></div></div>
+          <div class="results"><small>SEARCH RESULTS</small><h3>搜索来源 <em>12 条</em></h3><div class="source">[1] 权威资料与关键事实</div><div class="source">[2] 行业趋势与研究数据</div><small>FINAL REPORT</small><h2>AI 对知识工作的影响</h2><p>研究结论基于已沉淀证据生成，并保留引用与适用边界……</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="difference" class="section difference">
+      <div class="section-head"><div><div class="eyebrow">WHY BUILD IT</div><h2>不是替代 ChatGPT，<br>而是补齐<strong>研究工作流</strong></h2></div><p>一次性问题，直接用 ChatGPT、Codex 或豆包更高效；当研究需要重复执行、多人复核、证据追踪和中断恢复时，专用工作台才产生价值。</p></div>
+      <div class="compare-table">
+        <div class="compare-row head"><b>比较维度</b><b>通用聊天 / 深度研究</b><b>本项目</b></div>
+        <div class="compare-row"><span>适合任务</span><p>临时提问、开放探索、一次性交付</p><p>固定流程、持续研究、可审计交付</p></div>
+        <div class="compare-row"><span>过程控制</span><p>以对话为中心，过程由模型隐式组织</p><p>任务、Agent、状态和失败步骤显式可见</p></div>
+        <div class="compare-row"><span>证据管理</span><p>引用服务于当前回答</p><p>来源 → 任务笔记 → 报告，逐层可回溯</p></div>
+        <div class="compare-row"><span>继续研究</span><p>依赖上下文或重新组织提示词</p><p>支持暂停、续研、历史任务和结果导出</p></div>
+        <div class="compare-row"><span>成本</span><p>订阅内直接使用，个人场景更划算</p><p>API 按量付费，适合可复用流程与垂直产品验证</p></div>
+      </div>
+      <div class="honest-note"><b>产品边界</b><p>如果用户只是偶尔做一次研究，我会建议直接使用成熟平台。本项目的意义不是证明“自研一定更好”，而是验证如何把模型能力封装成可管理、可解释、可嵌入业务的产品流程。</p></div>
+    </section>
+
+    <section id="thinking" class="section two-col">
+      <div><div class="eyebrow">01 / PRODUCT THINKING</div><h2>真正的问题不是“搜不到”，<br>而是<strong>研究过程不可控</strong></h2></div>
+      <div class="problem-list">
+        <article><b>01</b><div><h3>问题没有被拆开</h3><p>单轮提问直接生成长答案，容易遗漏关键维度，也无法判断覆盖是否充分。</p></div></article>
+        <article><b>02</b><div><h3>结论与证据脱节</h3><p>来源散落在输出中，用户难以回溯“哪条证据支撑哪个判断”。</p></div></article>
+        <article><b>03</b><div><h3>失败后只能从头再来</h3><p>缺少任务状态、过程笔记和断点续研机制，研究过程无法管理。</p></div></article>
+      </div>
+    </section>
+
+    <section class="section strategy">
+      <div class="eyebrow">DESIGN PRINCIPLE</div><blockquote>不是让一个模型一次写得更长，<br>而是让多个专业角色<span>顺序协作、各司其职、结果可追溯。</span></blockquote>
+      <div class="principles"><article><i>拆</i><h3>先规划，再执行</h3><p>将模糊课题转为有意图、有检索词的 TODO。</p></article><article><i>证</i><h3>让证据先于结论</h3><p>来源进入笔记，报告只消费已经沉淀的证据。</p></article><article><i>补</i><h3>用反思修补缺口</h3><p>检查覆盖、逻辑与查询质量，必要时生成补充任务。</p></article></div>
+    </section>
+
+    <section id="system" class="section system">
+      <div class="section-head"><div><div class="eyebrow">02 / MULTI-AGENT SYSTEM</div><h2>从一个问题，到一份可信报告</h2></div><p>系统不是“多个聊天框”，而是一条有状态、有工具、有质量门的研究流水线。</p></div>
+      <div class="pipeline">
+        <article><span>01</span><i>PLAN</i><h3>TODO Planner</h3><p>拆解研究维度，生成任务与检索词</p></article><b>→</b>
+        <article><span>02</span><i>SEARCH</i><h3>SearchTool</h3><p>多轮联网检索并保留来源信息</p></article><b>→</b>
+        <article><span>03</span><i>SUMMARIZE</i><h3>Task Summarizer</h3><p>围绕任务目标归纳证据与分歧</p></article><b>↓</b>
+        <article><span>04</span><i>NOTE</i><h3>NoteTool</h3><p>沉淀可复用、可引用的研究笔记</p></article><b>→</b>
+        <article><span>05</span><i>REFLECT</i><h3>Evidence Review</h3><p>检查证据缺口并生成补充任务</p></article><b>→</b>
+        <article class="accent"><span>06</span><i>REPORT</i><h3>Report Writer</h3><p>基于笔记生成结构化最终报告</p></article>
+      </div>
+      <div class="architecture"><div><small>前端体验</small><b>启动卡片 · 三栏研究工作台 · SSE 实时进度</b></div><div><small>智能体编排</small><b>Planner → Tools → Summarizer → Reflection → Writer</b></div><div><small>数据与安全</small><b>服务端 API Key · 用户隔离 · R2 持久化 · Markdown 导出</b></div></div>
+    </section>
+
+    <section class="section decisions">
+      <div class="section-head"><div><div class="eyebrow">03 / KEY DECISIONS</div><h2>我做的，不只是把功能“做出来”</h2></div><p>每个产品决策都对应一个真实使用问题。</p></div>
+      <div class="decision-grid">
+        <article><span>决策 01</span><h3>用顺序协作替代自由对话</h3><p>研究任务有明确依赖关系。顺序执行更容易控制成本、恢复失败步骤，也方便解释当前进度。</p><small>用户价值：可预期、可暂停、可继续</small></article>
+        <article><span>决策 02</span><h3>把“笔记”作为中间事实层</h3><p>最终报告不直接消费原始搜索结果，而是读取经过任务总结与引用整理的笔记。</p><small>用户价值：减少幻觉、便于溯源</small></article>
+        <article><span>决策 03</span><h3>界面围绕研究状态组织</h3><p>左侧看总体进度，中间看任务与 Agent，右侧看来源、笔记和报告，让过程与结果同时可见。</p><small>用户价值：不用猜 AI 正在做什么</small></article>
+        <article><span>决策 04</span><h3>明确能力边界</h3><p>真实实现采用 OpenAI Responses + Web Search 与 Worker 编排，并未把框架名称当作能力本身。</p><small>产品价值：架构声明与实际实现一致</small></article>
+      </div>
+    </section>
+
+    <section id="delivery" class="section delivery">
+      <div class="eyebrow">04 / BUILD & VERIFY</div><h2>从文档、原型到可运行产品</h2>
+      <div class="score"><div><strong>4 / 4</strong><span>自动化链路测试通过</span></div><div><strong>6</strong><span>核心研究阶段</span></div><div><strong>3</strong><span>专业 Agent 角色</span></div><div><strong>1</strong><span>独立线上产品</span></div></div>
+      <div class="verify-grid"><article><b>✓</b><h3>完整链路验证</h3><p>Planner → Search → Summarizer → Note → Reflection → Report 的 SSE 链路通过测试。</p></article><article><b>✓</b><h3>持久化与隔离</h3><p>研究记录云端保存；用户只能访问自己的任务；旧数据可迁移且不丢失。</p></article><article><b>✓</b><h3>真实视觉验收</h3><p>启动页和研究工作台均在真实浏览器尺寸下完成交互与布局检查。</p></article></div>
+    </section>
+
+    <section id="case" class="section case-study">
+      <div class="section-head"><div><div class="eyebrow">06 / EXPLORE A CASE</div><h2>不要只看架构，<br>亲自走一遍研究过程</h2></div><p>公开演示使用预置案例，不调用付费 API；你可以切换任务、来源、研究笔记和最终报告，理解每一步如何衔接。</p></div>
+      <div class="case-card">
+        <div class="case-copy"><span class="demo-badge">公开演示 · 零 API 消耗</span><h3>AI 将如何改变知识工作？</h3><p>从任务规划开始，查看系统如何检索证据、沉淀笔记、识别风险，最后形成带来源的结构化报告。</p><ul><li>3 个可展开研究任务</li><li>6 个 Agent / Tool 阶段</li><li>来源、笔记与报告相互对应</li></ul><a class="button primary" href="/deep-research-portfolio/demo.html">自由探索工作台 ↗</a></div>
+        <div class="case-flow"><div><span>01</span><b>研究计划</b><small>问题拆解</small></div><i>→</i><div><span>02</span><b>证据检索</b><small>来源记录</small></div><i>→</i><div><span>03</span><b>研究笔记</b><small>事实沉淀</small></div><i>→</i><div><span>04</span><b>最终报告</b><small>引用整合</small></div></div>
+      </div>
+    </section>
+
+    <section class="section contribution">
+      <div><div class="eyebrow">05 / MY CONTRIBUTION</div><h2>一个人完成<br><span>从 0 到 1 的完整闭环</span></h2></div>
+      <ol><li><b>需求定义</b><span>从“生成答案”重构为“管理研究过程”</span></li><li><b>产品设计</b><span>任务、来源、笔记、质量门和报告的信息架构</span></li><li><b>Agent 设计</b><span>角色分工、工具调用、状态机和失败恢复</span></li><li><b>Vibe Coding</b><span>前后端实现、调试、测试和部署</span></li><li><b>体验验收</b><span>根据文档与参考界面持续校正视觉和交互</span></li></ol>
+    </section>
+
+    <section class="section footer-cta"><div class="eyebrow">EXPLORE THE WORKFLOW</div><h2>这不是一张概念图，<br>现在你可以直接进入工作台验证。</h2><div class="footer-actions"><a class="button primary" href="/deep-research-portfolio/demo.html">进入演示工作台 ↗</a><a class="button ghost" href="https://github.com/hujy-0525/deep-research-agent" target="_blank" rel="noreferrer">查看 GitHub 源码 ↗</a></div><p>演示工作台公开且不调用 API；真实研究服务采用账号保护。<br>胡嘉育 · AI 产品经理 / Vibe Coding 实践者</p></section>
+  </main>
+  <footer><span>© 2026 胡嘉育</span><span>Deep Research Agent Case Study</span></footer>
+  <script src="/deep-research-portfolio/app.js"></script>
+</body>
+</html>
